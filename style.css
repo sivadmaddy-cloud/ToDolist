@@ -1,0 +1,110 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:rgba(10, 10, 82, 1);
+}
+.container{
+    margin: 240px auto;
+    padding: 20px;
+    width: 400px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 10px;
+    box-shadow: 2px 2px 4px white;
+
+}
+h1{
+    margin-left: 70px;
+    margin-bottom: 40px;
+    text-shadow:100px;
+    font-weight:bold;
+}
+.input-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:20px;
+   
+}
+#task-input{
+    width: 100%;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    list-style: none;
+   
+   
+}
+/*js in that style*/
+ li {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    background-color: skyblue;
+    color:white:
+    margin: 10px 0;
+     padding: 7px;
+    border-radius: 10px;
+    word-wrap: break-word;       
+    flex-wrap: wrap;               
+}
+li span {
+  flex: 1;                       
+  word-break: break-word;         
+}
+.completed{
+    text-decoration: line-through;
+    color: gray;
+    cursor: pointer;
+}
+#add-buttu{
+    background-color:rgb(46, 46, 196);
+    color: white;
+    padding: 20px  20px;
+    border:none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.action-butt button{
+    margin-left: 5px;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.edit-butt{
+    background-color:white;
+    font-weight: bold;
+    padding: 5px 8px;
+    border-radius: 8px;
+    border: none; 
+    margin-inline: 8px;
+    cursor: pointer;
+}
+.complete-butt{
+    background-color:white;
+    color: black;
+    font-weight: bold;
+    border: none; 
+    padding: 5px 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 7px;
+}
+.delete-butt{
+    background-color:white;
+    color: white;
+    font-weight: bold;
+    border: none; 
+    padding: 5px 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+hr{
+border:2px solid black;
+}
